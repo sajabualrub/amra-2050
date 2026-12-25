@@ -21,4 +21,4 @@ The player character and the stadium crowd come from Adobe Mixamo, whose terms d
 
 ## Development
 
-Concept, game design, testing and project management by Saja Abu Alrub. Code was developed with AI assistance (Claude Code). Third-party models: [CREDITS.md](CREDITS.md)
+Built from scratch by a team of two co-leads, Saja Abu Alrub and a partner, who share design and development. Code was developed with AI assistance (Claude Code). Third-party models: [CREDITS.md](CREDITS.md)
