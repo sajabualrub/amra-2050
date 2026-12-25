@@ -1,0 +1,32 @@
+﻿AMRA 2050 - early test version (Windows 10/11, 64-bit)
+
+START / التشغيل
+1. Extract the whole ZIP first (right click > Extract All).  فكّوا ضغط الملف كامل أول إشي
+2. Open AMRA2050.exe.  افتحوا AMRA2050.exe
+3. To close the game press Alt+F4.  للخروج Alt+F4
+
+Windows may show a warning, because the game is not signed.
+Only run it if you got it from github.com/sajabualrub/amra-2050
+
+CONTROLS / التحكم
+W A S D / arrows   Move or drive          الحركة أو السواقة
+Mouse / wheel      Look / zoom            الكاميرا / التقريب
+Shift              Run                    ركض
+Space              Jump, or brake in car  نط، أو بريك بالسيارة
+F                  Interact, enter car    تفاعل أو ركوب السيارة
+R                  Reset                  إرجاع
+Tab                Engineer Mode          وضع المهندس
+T                  Time of day            وقت اليوم
+Y                  Change era             تغيير الزمن
+B                  Construction site      موقع البناء
+C                  Build                  بناء
+X                  Leave build            الخروج من البناء
+E                  Work                   شغل
+M                  Mission                المهمة
+L                  Arabic / English       اللغة
+H                  Hide help              إخفاء المساعدة
+F1                 Model credits          حقوق النماذج
+- and =            Interface size         حجم الواجهة
+Esc                Free the mouse         تحرير الماوس
+
+This is a work in progress. Please send Saja anything that looks wrong.
