@@ -1,0 +1,11 @@
+Model Information:
+* title:	JCB Backhoe Loader 3CX Tractor
+* source:	https://sketchfab.com/3d-models/jcb-backhoe-loader-3cx-tractor-5b2d02e1c1c14deba0f9c8d75fff54b6
+* author:	Kyle Burton (https://sketchfab.com/chimeracreations)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "JCB Backhoe Loader 3CX Tractor" (https://sketchfab.com/3d-models/jcb-backhoe-loader-3cx-tractor-5b2d02e1c1c14deba0f9c8d75fff54b6) by Kyle Burton (https://sketchfab.com/chimeracreations) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

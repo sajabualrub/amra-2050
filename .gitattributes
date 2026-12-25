@@ -1,0 +1,2 @@
+* -text
+Assets/Amra/Cars/Baked/Car_SuvM.asset filter=lfs diff=lfs merge=lfs -text

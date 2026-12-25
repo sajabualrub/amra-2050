@@ -1,0 +1,11 @@
+Model Information:
+* title:	2021 Bmw M4 Competition
+* source:	https://sketchfab.com/3d-models/2021-bmw-m4-competition-6b4d1393bd7c437eb6fc37bf937d96b2
+* author:	Res1n (https://sketchfab.com/Res1n)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "2021 Bmw M4 Competition" (https://sketchfab.com/3d-models/2021-bmw-m4-competition-6b4d1393bd7c437eb6fc37bf937d96b2) by Res1n (https://sketchfab.com/Res1n) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

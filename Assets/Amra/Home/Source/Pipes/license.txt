@@ -1,0 +1,11 @@
+Model Information:
+* title:	Modular Sewer Pipes
+* source:	https://sketchfab.com/3d-models/modular-sewer-pipes-c83bcb9d892741d5ad90353239212691
+* author:	FrodoUndead (https://sketchfab.com/FrodoUndead)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Modular Sewer Pipes" (https://sketchfab.com/3d-models/modular-sewer-pipes-c83bcb9d892741d5ad90353239212691) by FrodoUndead (https://sketchfab.com/FrodoUndead) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

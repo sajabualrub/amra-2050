@@ -1,0 +1,122 @@
+fileFormatVersion: 2
+guid: df95fe825a8663a4ab6995012c878741
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\Amra\Site\Source\Excavator\scene.bin
+    assetPath: Assets\Amra\Site\Source\Excavator\scene.bin
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface139_baseColor.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface139_baseColor.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface139_metallicRoughness.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface139_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface139_normal.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface139_normal.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface129_baseColor.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface129_baseColor.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface129_metallicRoughness.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface129_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface143_baseColor.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface143_baseColor.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface143_metallicRoughness.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface143_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface143_normal.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface143_normal.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface136_baseColor.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface136_baseColor.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface151_baseColor.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface151_baseColor.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface154_baseColor.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface154_baseColor.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface130_baseColor.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface130_baseColor.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface130_metallicRoughness.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface130_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface130_normal.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface130_normal.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface146_baseColor.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface146_baseColor.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface137_baseColor.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface137_baseColor.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface137_metallicRoughness.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface137_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface149_baseColor.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface149_baseColor.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface124_baseColor.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface124_baseColor.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface124_metallicRoughness.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface124_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface144_baseColor.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface144_baseColor.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface144_metallicRoughness.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface144_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface144_normal.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface144_normal.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface127_baseColor.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface127_baseColor.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface127_metallicRoughness.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface127_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface127_normal.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface127_normal.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface141_baseColor.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface141_baseColor.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface141_metallicRoughness.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface141_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface141_normal.png
+    assetPath: Assets\Amra\Site\Source\Excavator\textures\poclainaiStandardSurface141_normal.png
+  reportItems:
+  - type: 2
+    code: 20
+    messages:
+    - KHR_materials_specular
